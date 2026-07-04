@@ -1,0 +1,17 @@
+{
+  "skill_name": "模板技能",
+  "version": "1.0.0",
+  "author": "xiaofan",
+  "description": "技能模板配置文件",
+  "params": {
+    "param1": "value1",
+    "param2": "value2",
+    "threshold": 0.5,
+    "enabled": true
+  },
+  "paths": {
+    "input_dir": "./input",
+    "output_dir": "./output",
+    "temp_dir": "./temp"
+  }
+}
